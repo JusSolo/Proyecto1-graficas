@@ -1,0 +1,7 @@
+/Users/juanluis/Documents/educacion/U/semestres/semestre_10/Graficas/Proyecto-1-Raycasting/cachot/target/debug/build/raylib-sys-b4f0540e2b9f0fde/out/lib/libraylib.a
+/Users/juanluis/Documents/educacion/U/semestres/semestre_10/Graficas/Proyecto-1-Raycasting/cachot/target/debug/build/raylib-sys-b4f0540e2b9f0fde/out/include/raylib.h
+/Users/juanluis/Documents/educacion/U/semestres/semestre_10/Graficas/Proyecto-1-Raycasting/cachot/target/debug/build/raylib-sys-b4f0540e2b9f0fde/out/include/rlgl.h
+/Users/juanluis/Documents/educacion/U/semestres/semestre_10/Graficas/Proyecto-1-Raycasting/cachot/target/debug/build/raylib-sys-b4f0540e2b9f0fde/out/include/raymath.h
+/Users/juanluis/Documents/educacion/U/semestres/semestre_10/Graficas/Proyecto-1-Raycasting/cachot/target/debug/build/raylib-sys-b4f0540e2b9f0fde/out/lib/pkgconfig/raylib.pc
+/Users/juanluis/Documents/educacion/U/semestres/semestre_10/Graficas/Proyecto-1-Raycasting/cachot/target/debug/build/raylib-sys-b4f0540e2b9f0fde/out/lib/cmake/raylib/raylib-config-version.cmake
+/Users/juanluis/Documents/educacion/U/semestres/semestre_10/Graficas/Proyecto-1-Raycasting/cachot/target/debug/build/raylib-sys-b4f0540e2b9f0fde/out/lib/cmake/raylib/raylib-config.cmake

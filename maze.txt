@@ -1,0 +1,17 @@
+###############
+#########   ###
+########     ##
+########  e  ##
+########     ##
+#########   ###
+XXXXXXXX## ## M
+X             M
+X     XXXM MMMM
+X             M
+XXXXXXXXX  KK M
+MMMMMMMMM  KK M
+M             M
+M     MMMM MMMM
+M   M    M MMMM
+M   M    MgMMMM
+MMMMMMMMMMMMMMM

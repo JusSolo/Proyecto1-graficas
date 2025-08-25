@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/juanluis/Documents/educacion/U/semestres/semestre_10/Graficas/Proyecto-1-Raycasting/cachot/target/debug/build/raylib-sys-91982a7c503320ce/out/build/cmake_install.cmake",
+		"/Users/juanluis/Documents/educacion/U/semestres/semestre_10/Graficas/Proyecto-1-Raycasting/cachot/target/debug/build/raylib-sys-91982a7c503320ce/out/build/raylib/cmake_install.cmake",
+		"/Users/juanluis/Documents/educacion/U/semestres/semestre_10/Graficas/Proyecto-1-Raycasting/cachot/target/debug/build/raylib-sys-91982a7c503320ce/out/build/raylib/external/glfw/cmake_install.cmake",
+		"/Users/juanluis/Documents/educacion/U/semestres/semestre_10/Graficas/Proyecto-1-Raycasting/cachot/target/debug/build/raylib-sys-91982a7c503320ce/out/build/raylib/external/glfw/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
